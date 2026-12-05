@@ -1,0 +1,18 @@
+# Small hand-written example. Job names and hosts are made up.
+
+[[job]]
+name = "backup"
+cron = "30 1 * * *"
+tz = "America/New_York"   # 1 Nov 2026 is the fall-back night: 01:30 happens twice
+
+[[job]]
+name = "report"
+cron = "0 */6 * * *"
+tz = "UTC"
+grace = "5m"
+
+[[job]]
+name = "export"
+xml = "tasks/export.xml"  # Task Scheduler export: daily 07:00, every 4h for 12h
+tz = "America/Los_Angeles"
+max_duration = "15m"
