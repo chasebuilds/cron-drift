@@ -216,6 +216,12 @@ pytest -q
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14. All data in the repo, tests and demo is synthetic: made-up job names and `*.example` hosts.
 
+## Related projects
+
+- [cron-cal](https://github.com/chasebuilds/cron-cal): schedule linter and calendar for cron and systemd timers
+- [sla-calc](https://github.com/chasebuilds/sla-calc): offline support ticket SLA engine
+- [oncall-rot](https://github.com/chasebuilds/oncall-rot): on-call rotation planner with fairness balancing
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
